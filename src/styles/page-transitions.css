@@ -1,0 +1,97 @@
+/* Optimized Page Transitions - Hardware Accelerated */
+
+/* Force GPU acceleration for smooth transitions */
+.App {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Optimize motion components */
+[class*="motion"] {
+  will-change: opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Ensure smooth page transitions */
+.HomePage,
+.AboutPage,
+.DestinationPage,
+.TourPage,
+.ContactPage,
+.BlogPage {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: opacity;
+}
+
+/* Prevent layout shift during transitions */
+body {
+  overflow-x: hidden;
+}
+
+/* Optimize scrolling performance */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Disable smooth scroll behavior globally for instant transitions */
+html {
+  scroll-behavior: auto !important;
+}
+
+/* Optimize images and media for transitions */
+img,
+video,
+picture {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Performance optimization for animations */
+@media (prefers-reduced-motion: no-preference) {
+  /* Enable GPU acceleration only when motion is preferred */
+  .HomePage,
+  .AboutPage,
+  .DestinationPage,
+  .TourPage,
+  .ContactPage,
+  .BlogPage {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Prevent flash of unstyled content */
+.App > div {
+  min-height: 100vh;
+}
+
+/* Optimize route transitions */
+.tour-page,
+.blog-page,
+.contact-page {
+  contain: layout style paint;
+}

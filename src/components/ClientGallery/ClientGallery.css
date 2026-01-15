@@ -1,0 +1,130 @@
+/* Client Gallery - Full Width Design */
+
+.client-gallery-section {
+  width: 100%;
+  background: #1B4332;
+  padding: 0;
+}
+
+.client-gallery-header {
+  text-align: center;
+  padding: 4rem 2rem 3rem;
+  background: #1B4332;
+}
+
+.client-gallery-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #D4AF37;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin: 0 0 1rem 0;
+}
+
+.client-gallery-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #F5F3EF;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.client-gallery-description {
+  font-size: 1.125rem;
+  color: #F5F3EF;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@media (min-width: 1024px) {
+  .client-gallery-title {
+    font-size: 3.75rem;
+  }
+}
+
+.client-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-auto-rows: 250px;
+  gap: 0;
+  width: 100%;
+}
+
+.client-gallery-item {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.client-gallery-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.client-gallery-item:hover .client-gallery-image {
+  transform: scale(1.08);
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+  .client-gallery-grid {
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 230px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .client-gallery-title {
+    font-size: 2.25rem;
+  }
+
+  .client-gallery-grid {
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .client-gallery-header {
+    padding: 3rem 1.5rem 2rem;
+  }
+
+  .client-gallery-title {
+    font-size: 2rem;
+  }
+
+  .client-gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 180px;
+  }
+}
+
+@media (max-width: 640px) {
+  .client-gallery-title {
+    font-size: 1.75rem;
+  }
+
+  .client-gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .client-gallery-header {
+    padding: 2.5rem 1rem 1.5rem;
+  }
+
+  .client-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+  }
+}

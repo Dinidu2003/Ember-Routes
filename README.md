@@ -1,158 +1,70 @@
-# Ember Routes - Travel Agency Website
+# Getting Started with Create React App
 
-A modern, feature-rich travel agency website built with React, offering seamless booking experiences for tours, accommodations, and travel destinations.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## 🌟 Features
+## Available Scripts
 
-### Core Functionality
-- **Destination Explorer**: Browse and discover amazing travel destinations
-- **Tour Packages**: Curated tour packages with detailed itineraries
-- **Accommodation Booking**: Hotel search and booking with filters and amenities
-- **Blog Section**: Travel stories, tips, and destination guides
-- **Contact & Booking**: Integrated email service for inquiries and bookings
-- **Client Gallery**: Showcase of travel experiences and testimonials
+In the project directory, you can run:
 
-### User Experience
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop
-- **Smooth Animations**: Premium animations and page transitions
-- **Performance Optimized**: Fast loading times with lazy loading and code splitting
-- **SEO Friendly**: Optimized for search engines with proper meta tags
-- **Accessibility**: WCAG compliant with screen reader support
+### `npm start`
 
-## 🚀 Quick Start
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-### Installation
+### `npm test`
 
-```bash
-# Clone the repository
-git clone https://github.com/Dinidu2003/Ember-Routes.git
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-# Navigate to project directory
-cd Ember-Routes
+### `npm run build`
 
-# Install dependencies
-npm install
-```
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-### Development
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-**On Windows:**
-```powershell
-.\start-dev.ps1
-```
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-**On macOS/Linux:**
-```bash
-./start-dev.sh
-```
+### `npm run eject`
 
-Or use npm directly:
-```bash
-npm start
-```
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-The application will open at `http://localhost:3000`
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-### Build for Production
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-```bash
-npm run build
-```
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-The optimized production build will be in the `build/` directory.
+## Learn More
 
-## 📁 Project Structure
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-```
-travel-agency-website/
-├── public/              # Static assets
-├── src/
-│   ├── components/      # React components
-│   │   ├── About/       # About page components
-│   │   ├── Accommodation/  # Hotel & accommodation
-│   │   ├── Blog/        # Blog components
-│   │   ├── Contact/     # Contact forms
-│   │   ├── Destination/ # Destination pages
-│   │   ├── Tour/        # Tour packages
-│   │   └── ui/          # Reusable UI components
-│   ├── hooks/           # Custom React hooks
-│   ├── pages/           # Page components
-│   ├── styles/          # Global styles
-│   └── utils/           # Utility functions
-└── docs/                # Documentation files
-```
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-## 🛠️ Technologies Used
+### Code Splitting
 
-- **Frontend**: React 18
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Email Service**: EmailJS
-- **Build Tool**: Create React App
-- **Performance**: React lazy loading, code splitting
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-## 📧 Email Configuration
+### Analyzing the Bundle Size
 
-The website uses EmailJS for contact forms and booking inquiries. To set up:
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-1. Create an account at [EmailJS](https://www.emailjs.com/)
-2. Set up email templates
-3. Configure environment variables
+### Making a Progressive Web App
 
-See [EMAILJS_SETUP_GUIDE.md](EMAILJS_SETUP_GUIDE.md) for detailed instructions.
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-## 📚 Documentation
+### Advanced Configuration
 
-- [Architecture Diagram](ARCHITECTURE_DIAGRAM.md) - System architecture overview
-- [Performance Guide](PERFORMANCE_GUIDE.md) - Performance optimization strategies
-- [Accessibility & SEO](ACCESSIBILITY_SEO_GUIDE.md) - Best practices
-- [Blog Documentation](BLOG_DOCUMENTATION.md) - Blog system guide
-- [EmailJS Setup](EMAILJS_SETUP_GUIDE.md) - Email configuration
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-## 🎨 Key Features Breakdown
+### Deployment
 
-### Accommodation System
-- Advanced search and filtering
-- Hotel cards with amenities
-- Detailed hotel pages
-- Booking integration
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### Blog Platform
-- Category-based organization
-- Featured posts
-- Related articles
-- Social sharing
+### `npm run build` fails to minify
 
-### Performance Optimizations
-- Image lazy loading
-- Code splitting
-- Font optimization
-- Resource preloading
-- Performance monitoring
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👤 Author
-
-**Dinidu2003**
-- GitHub: [@Dinidu2003](https://github.com/Dinidu2003)
-
-## 🙏 Acknowledgments
-
-- Built with Create React App
-- Styled with Tailwind CSS
-- Icons and UI components from various open-source libraries
-
----
-
-**Made with ❤️ for travelers around the world**
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

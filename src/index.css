@@ -1,0 +1,242 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optimized page transitions */
+@import './styles/page-transitions.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import './styles/theme-enhancements.css';
+@import './styles/premium-animations.css';
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    overflow-x: hidden;
+  }
+  
+  body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+  
+  /* Use content-visibility for better rendering performance */
+  section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 500px;
+  }
+  
+  /* Optimize images */
+  img {
+    content-visibility: auto;
+    image-rendering: -webkit-optimize-contrast;
+  }
+  
+  /* Ensure no fixed background attachments for mobile performance */
+  *[style*="background-attachment"] {
+    background-attachment: scroll !important;
+  }
+}
+
+@layer components {
+  .glass-morphism {
+    @apply backdrop-blur-md bg-white/10 border border-white/20;
+  }
+  
+  .btn-primary {
+    @apply bg-crimson-red hover:bg-deep-red text-coconut-white px-8 py-4 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-glow-red hover:shadow-glow-crimson;
+  }
+  
+  .btn-secondary {
+    @apply bg-forest-green hover:bg-dark-forest text-coconut-white px-8 py-4 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-glow-green;
+  }
+  
+  .btn-accent {
+    @apply bg-emerald-green hover:bg-forest-green text-coconut-white px-8 py-4 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-glow-emerald;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-forest-green via-emerald-green to-crimson-red bg-clip-text text-transparent;
+  }
+  
+  .brand-gradient {
+    @apply bg-gradient-to-r from-dark-forest to-forest-green;
+  }
+  
+  .tropical-gradient {
+    @apply bg-gradient-to-br from-dark-forest via-forest-green to-emerald-green;
+  }
+  
+  .danger-gradient {
+    @apply bg-gradient-to-r from-crimson-red to-deep-red;
+  }
+  
+  .success-gradient {
+    @apply bg-gradient-to-r from-emerald-green to-forest-green;
+  }
+}
+
+@layer utilities {
+  /* Accessibility improvements */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* Focus styles for better accessibility */
+  .focus-visible {
+    @apply focus:outline-none focus:ring-4 focus:ring-sunset-gold/30;
+  }
+
+  /* Shimmer loading animation */
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+
+  /* Skip to main content link for screen readers */
+  .skip-link {
+    @apply absolute -top-10 left-0 bg-jungle-green text-coconut-white px-4 py-2 z-50 focus:top-0 transition-all duration-200;
+  }
+
+  /* Custom scrollbar styles */
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  
+  .scrollbar-thumb-emerald\/30::-webkit-scrollbar-thumb {
+    background-color: rgba(82, 183, 136, 0.3);
+    border-radius: 2px;
+  }
+  
+  .hover\:scrollbar-thumb-emerald\/50:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(82, 183, 136, 0.5);
+  }
+  
+  .scrollbar-track-transparent::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  /* Hardware acceleration for smoother animations */
+  .transform-gpu {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+    will-change: transform;
+  }
+
+  /* Smooth momentum scrolling */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Performance optimization for all animated elements */
+  [class*="animate-"],
+  [class*="motion-"],
+  .footer-section,
+  .footer-particles,
+  .particle {
+    will-change: auto;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+  
+  /* Optimized animations for better performance */
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Optimize card hover effects */
+  .card-hover {
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), 
+                box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-4px);
+  }
+
+  /* Enhanced scrollbar styling */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(82, 183, 136, 0.3) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 3px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(82, 183, 136, 0.3);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: rgba(82, 183, 136, 0.5);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:active {
+    background: rgba(82, 183, 136, 0.7);
+  }
+}
